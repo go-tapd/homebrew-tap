@@ -5,21 +5,21 @@
 class Tapd < Formula
   desc "TAPD command line client"
   homepage "https://github.com/go-tapd/cli"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/go-tapd/cli/releases/download/v0.2.1/tapd_0.2.1_Darwin_x86_64.tar.gz"
-      sha256 "74d8873d7f793615c4ac79510d949009914294bb9896901b87365e9bed945036"
+      url "https://github.com/go-tapd/cli/releases/download/v0.2.2/tapd_0.2.2_Darwin_x86_64.tar.gz"
+      sha256 "33d738a8a0e04ab8f68e91fca86f72f8a46f822645fadd8d4085984694e362c6"
 
       define_method(:install) do
         bin.install "tapd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/go-tapd/cli/releases/download/v0.2.1/tapd_0.2.1_Darwin_arm64.tar.gz"
-      sha256 "c8f1c240c496183c11d519048ca7c28c90ff85a7039bb2420af42433fcaf8b8b"
+      url "https://github.com/go-tapd/cli/releases/download/v0.2.2/tapd_0.2.2_Darwin_arm64.tar.gz"
+      sha256 "7d42b338e54b2ba2f4817103458acfde01c700ee26780f92b04661a4b6da14a4"
 
       define_method(:install) do
         bin.install "tapd"
@@ -29,15 +29,15 @@ class Tapd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-tapd/cli/releases/download/v0.2.1/tapd_0.2.1_Linux_x86_64.tar.gz"
-      sha256 "d53fa43e4b1bb6dfcb95dce32842f42dc76dc12772061602a5073a598cf80a49"
+      url "https://github.com/go-tapd/cli/releases/download/v0.2.2/tapd_0.2.2_Linux_x86_64.tar.gz"
+      sha256 "79182441f61bb20f0924ef974e6974f07ee6204dd5ed8f1b2db6270698b4a3d2"
       define_method(:install) do
         bin.install "tapd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-tapd/cli/releases/download/v0.2.1/tapd_0.2.1_Linux_arm64.tar.gz"
-      sha256 "539e091b8bee0e4e4d6c0a1731015534879e9af1e72943964d5fd02c14e6c64f"
+      url "https://github.com/go-tapd/cli/releases/download/v0.2.2/tapd_0.2.2_Linux_arm64.tar.gz"
+      sha256 "5f9da35fc5f0103de99f4d1eb197074ce0bf690cd3d657263834922680f5183c"
       define_method(:install) do
         bin.install "tapd"
       end
